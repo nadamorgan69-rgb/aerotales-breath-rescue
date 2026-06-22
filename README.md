@@ -59,6 +59,9 @@ The brochure highlights several developmental themes:
 - `assets/images/kids-game-board.png`
   Main game board and instruction layout for `Breath Rescue`.
 
+- `documentation/Report_Sec1_Team2_MDP311.pdf`
+  Uploaded supporting project report added to the repository.
+
 ## Project Images
 
 ### Brochure
@@ -68,6 +71,10 @@ The brochure highlights several developmental themes:
 ### Kids' Game Board
 
 ![Kids game board](assets/images/kids-game-board.png)
+
+## Documentation
+
+- [Supporting Project Report](documentation/Report_Sec1_Team2_MDP311.pdf)
 
 ## Notes
 
